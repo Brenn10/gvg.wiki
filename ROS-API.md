@@ -1,6 +1,3 @@
-# ROS API
-How this project hooks into ROS.
-
 ## ROS Parameters
 
 laser_offset_x, laser_offset_y: Set the distance offset of the laser range finder on the robot. e.g.: 0,0 offset if laser is centered on robot
